@@ -38,3 +38,11 @@ Run `yarn checks` before every commit.
 - Keep every `@tradejs/*` runtime package in both `peerDependencies` and `devDependencies`, never in `dependencies`.
 - The consuming TradeJS Project must own the exact runtime composition; nested TradeJS package copies are forbidden.
 - Keep the package-contract test in `yarn checks` whenever dependency metadata changes.
+
+## Trading risks
+
+Keep the risk notice near the top of the README when creating a strategy.
+Cover investment advice, simulated results, possible loss of capital, leverage,
+execution failures and the user's responsibility for settings and decisions.
+Label hypothetical results next to each published performance table or chart.
+Link to the [risk guide](https://docs.tradejs.dev/introduction/trading-risks).

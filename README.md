@@ -4,6 +4,14 @@ Repository template for one independently versioned TradeJS strategy package.
 The package exports `strategyEntries`, which can be registered from
 `tradejs.config.ts`.
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Strategy signals and settings do not constitute investment advice.
+> Backtests simulate trades on historical data and cannot guarantee future returns.
+> You can lose your entire trading capital. Leverage magnifies losses.
+> Software errors and connection or exchange failures can disrupt automated orders.
+> You are responsible for your settings, risk limits and trading decisions.
+
 The checked-in example is intentionally non-publishable. Before the first
 release:
 
